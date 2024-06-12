@@ -1,0 +1,1 @@
+Welcome to the minimilitiamodapk wiki! [mini militia ](https://minimilitiamodapk.org/) is created by the developers as per their requirment you can use any of the mods to play the game and win the chance
